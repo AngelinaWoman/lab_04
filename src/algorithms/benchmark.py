@@ -1,6 +1,10 @@
 import time
+
+from algorithms.generators import (
+    generate_random,
+)
 from algorithms.sorting import bubble_sort, quick_sort
-from algorithms.generators import generate_random, generate_sorted, generate_reversed, generate_nearly_sorted, generate_duplicates
+
 
 def benchmark(sorting_algorithm, generator, size, seed=None):
     times = []
@@ -12,6 +16,7 @@ def benchmark(sorting_algorithm, generator, size, seed=None):
         end = time.time()
         times.append(end - start)
     return sum(times) / len(times)
+
 
 if __name__ == "__main__":
     bubble_100 = benchmark(bubble_sort, generate_random, 100)

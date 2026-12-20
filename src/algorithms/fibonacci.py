@@ -1,5 +1,7 @@
-from functools import lru_cache
+from functools import cache
+
 from algorithms.errors import InvalidInputError
+
 
 def iterative(number):
     number_1 = 0
@@ -8,7 +10,8 @@ def iterative(number):
         number_1, number_2 = number_2, number_1 + number_2
     return number_1
 
-@lru_cache(maxsize=None)
+
+@cache
 def recursive(number):
     if not isinstance(number, int) or number < 0:
         raise InvalidInputError("Число должно быть целым и неотрицательным")

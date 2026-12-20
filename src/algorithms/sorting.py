@@ -1,5 +1,6 @@
 from algorithms.errors import InvalidInputError
 
+
 def bubble_sort(lst):
     if not isinstance(lst, list):
         raise InvalidInputError("Аргумент должен быть списком")
@@ -11,6 +12,7 @@ def bubble_sort(lst):
             if lst_sorted[j] > lst_sorted[j + 1]:
                 lst_sorted[j], lst_sorted[j + 1] = lst_sorted[j + 1], lst_sorted[j]
     return lst_sorted
+
 
 def quick_sort(lst):
     if not isinstance(lst, list):
