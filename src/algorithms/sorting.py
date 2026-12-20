@@ -20,6 +20,6 @@ def quick_sort(lst):
         return lst_sorted
     pivot = lst_sorted[0]
     less = [number for number in lst_sorted[1:] if number < pivot]
-    equals = [number for number in lst_sorted[1:] if number == pivot]
+    equals = [pivot] + [number for number in lst_sorted[1:] if number == pivot]
     more = [number for number in lst_sorted[1:] if number > pivot]
     return quick_sort(less) + equals + quick_sort(more)
