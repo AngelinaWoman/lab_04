@@ -3,3 +3,6 @@ class AlgorithmsError(Exception):
 
 class InvalidInputError(AlgorithmsError):
     pass
+
+class EmptyStackError(AlgorithmsError):
+    pass
